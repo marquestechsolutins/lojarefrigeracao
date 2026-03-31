@@ -1,0 +1,660 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Refrigeração Santos | Peças, Serviços e Manutenção</title>
+  <meta name="description" content="Refrigeração Santos – especialistas em manutenção, conserto e venda de eletrodomésticos de refrigeração e máquinas de lavar em Barueri, SP." />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Poppins:wght@300;400;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css" />
+
+  <!-- AOS Animations -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===== CURSOR PERSONALIZADO ===== -->
+  <div class="cursor-dot"></div>
+  <div class="cursor-outline"></div>
+
+  <!-- ===== HEADER / NAV ===== -->
+  <header class="header" id="header">
+    <nav class="nav container">
+      <a href="#home" class="nav__logo">
+        <div class="logo-icon">
+          <i class="fas fa-snowflake"></i>
+        </div>
+        <div class="logo-text">
+          <span class="logo-main">Refrigeração</span>
+          <span class="logo-sub">Santos</span>
+        </div>
+      </a>
+
+      <ul class="nav__list" id="navList">
+        <li><a href="#home" class="nav__link active">Início</a></li>
+        <li><a href="#services" class="nav__link">Serviços</a></li>
+        <li><a href="#diferenciais" class="nav__link">Diferenciais</a></li>
+        <li><a href="#avaliacoes" class="nav__link">Avaliações</a></li>
+        <li><a href="#contato" class="nav__link">Contato</a></li>
+      </ul>
+
+      <a href="https://wa.me/5511940690013?text=Olá!%20Preciso%20de%20orçamento." target="_blank" class="nav__cta btn btn--primary">
+        <i class="fab fa-whatsapp"></i>
+        Falar no WhatsApp
+      </a>
+
+      <button class="nav__toggle" id="navToggle" aria-label="Menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </nav>
+  </header>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="home">
+    <div class="hero__bg-particles" id="particles"></div>
+    <div class="hero__overlay"></div>
+
+    <div class="container hero__content">
+      <div class="hero__badge" data-aos="fade-down" data-aos-duration="800">
+        <i class="fas fa-star"></i>
+        <span>4.1★ — Mais de 47 avaliações no Google</span>
+      </div>
+
+      <h1 class="hero__title" data-aos="fade-up" data-aos-duration="900" data-aos-delay="100">
+        Especialistas em<br />
+        <span class="gradient-text">Refrigeração</span><br />
+        e Linha Branca
+      </h1>
+
+      <p class="hero__subtitle" data-aos="fade-up" data-aos-duration="900" data-aos-delay="200">
+        Manutenção, conserto e venda de peças para geladeiras, freezers e máquinas de lavar. Atendimento ágil em Barueri e região.
+      </p>
+
+      <div class="hero__actions" data-aos="fade-up" data-aos-duration="900" data-aos-delay="300">
+        <a href="https://wa.me/5511940690013?text=Olá!%20Preciso%20de%20orçamento." target="_blank" class="btn btn--primary btn--lg pulse-btn">
+          <i class="fab fa-whatsapp"></i>
+          Orçamento Grátis
+        </a>
+        <a href="tel:+551141612856" class="btn btn--outline btn--lg">
+          <i class="fas fa-phone"></i>
+          (11) 4161-2856
+        </a>
+      </div>
+
+      <div class="hero__stats" data-aos="fade-up" data-aos-duration="900" data-aos-delay="400">
+        <div class="stat">
+          <span class="stat__number" data-target="1200">0</span>
+          <span class="stat__label">Equipamentos Reparados</span>
+        </div>
+        <div class="stat__divider"></div>
+        <div class="stat">
+          <span class="stat__number" data-target="47">0</span>
+          <span class="stat__label">Avaliações 5 Estrelas</span>
+        </div>
+        <div class="stat__divider"></div>
+        <div class="stat">
+          <span class="stat__number" data-target="15">0</span>
+          <span class="stat__label">Anos de Experiência</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero__scroll-indicator">
+      <span>Role para baixo</span>
+      <div class="scroll-arrow">
+        <i class="fas fa-chevron-down"></i>
+      </div>
+    </div>
+
+    <!-- Floating elements -->
+    <div class="hero__floating hero__floating--1">
+      <i class="fas fa-snowflake"></i>
+    </div>
+    <div class="hero__floating hero__floating--2">
+      <i class="fas fa-temperature-low"></i>
+    </div>
+    <div class="hero__floating hero__floating--3">
+      <i class="fas fa-wind"></i>
+    </div>
+  </section>
+
+  <!-- ===== SERVICES ===== -->
+  <section class="services section" id="services">
+    <div class="container">
+      <div class="section__header" data-aos="fade-up">
+        <span class="section__tag">O que fazemos</span>
+        <h2 class="section__title">Nossos <span class="gradient-text">Serviços</span></h2>
+        <p class="section__desc">Soluções completas para refrigeração residencial e comercial com qualidade e rapidez.</p>
+      </div>
+
+      <div class="services__grid">
+
+        <div class="service-card" data-aos="fade-up" data-aos-delay="0">
+          <div class="service-card__icon-wrap">
+            <div class="service-card__icon">
+              <i class="fas fa-tools"></i>
+            </div>
+          </div>
+          <h3 class="service-card__title">Manutenção e Conserto</h3>
+          <p class="service-card__desc">Diagnóstico preciso e reparo de geladeiras, freezers, frigobar e máquinas de lavar. Serviço técnico especializado com garantia.</p>
+          <ul class="service-card__list">
+            <li><i class="fas fa-check-circle"></i> Geladeiras e Refrigeradores</li>
+            <li><i class="fas fa-check-circle"></i> Freezers verticais e horizontais</li>
+            <li><i class="fas fa-check-circle"></i> Frigobar e adegas</li>
+          </ul>
+        </div>
+
+        <div class="service-card service-card--featured" data-aos="fade-up" data-aos-delay="100">
+          <div class="service-card__badge">Popular</div>
+          <div class="service-card__icon-wrap">
+            <div class="service-card__icon">
+              <i class="fas fa-tshirt"></i>
+            </div>
+          </div>
+          <h3 class="service-card__title">Máquinas de Lavar</h3>
+          <p class="service-card__desc">Reparo de máquinas de lavar e lava-louças de todas as marcas. Resolução ágil de vazamentos, barulhos e falhas eletrônicas.</p>
+          <ul class="service-card__list">
+            <li><i class="fas fa-check-circle"></i> Máquinas de lavar roupas</li>
+            <li><i class="fas fa-check-circle"></i> Lava e seca</li>
+            <li><i class="fas fa-check-circle"></i> Lava-louças</li>
+          </ul>
+        </div>
+
+        <div class="service-card" data-aos="fade-up" data-aos-delay="200">
+          <div class="service-card__icon-wrap">
+            <div class="service-card__icon">
+              <i class="fas fa-boxes"></i>
+            </div>
+          </div>
+          <h3 class="service-card__title">Peças e Acessórios</h3>
+          <p class="service-card__desc">Loja com peças originais e compatíveis para todos os modelos. Borrachas, compressores, termostatos e muito mais em estoque.</p>
+          <ul class="service-card__list">
+            <li><i class="fas fa-check-circle"></i> Borrachas e vedações</li>
+            <li><i class="fas fa-check-circle"></i> Compressores</li>
+            <li><i class="fas fa-check-circle"></i> Termostatos e sensores</li>
+          </ul>
+        </div>
+
+        <div class="service-card" data-aos="fade-up" data-aos-delay="300">
+          <div class="service-card__icon-wrap">
+            <div class="service-card__icon">
+              <i class="fas fa-home"></i>
+            </div>
+          </div>
+          <h3 class="service-card__title">Atendimento Domiciliar</h3>
+          <p class="service-card__desc">Nossos técnicos vão até você. Atendimento rápido e eficiente na sua residência ou empresa em Barueri e região.</p>
+          <ul class="service-card__list">
+            <li><i class="fas fa-check-circle"></i> Barueri e região</li>
+            <li><i class="fas fa-check-circle"></i> Agendamento pelo WhatsApp</li>
+            <li><i class="fas fa-check-circle"></i> Orçamento no local</li>
+          </ul>
+        </div>
+
+        <div class="service-card" data-aos="fade-up" data-aos-delay="400">
+          <div class="service-card__icon-wrap">
+            <div class="service-card__icon">
+              <i class="fas fa-store"></i>
+            </div>
+          </div>
+          <h3 class="service-card__title">Loja Física</h3>
+          <p class="service-card__desc">Visite nossa loja! Atendimento presencial com estoque de peças e orçamento na hora. Fácil acesso em Vila Engenho Novo, Barueri.</p>
+          <ul class="service-card__list">
+            <li><i class="fas fa-check-circle"></i> R. Cafelândia, 251 – Barueri</li>
+            <li><i class="fas fa-check-circle"></i> Seg–Sex até 18h</li>
+            <li><i class="fas fa-check-circle"></i> Estoque completo</li>
+          </ul>
+        </div>
+
+        <div class="service-card" data-aos="fade-up" data-aos-delay="500">
+          <div class="service-card__icon-wrap">
+            <div class="service-card__icon">
+              <i class="fas fa-shield-alt"></i>
+            </div>
+          </div>
+          <h3 class="service-card__title">Garantia nos Serviços</h3>
+          <p class="service-card__desc">Todos os nossos reparos têm garantia. Trabalhamos com qualidade e responsabilidade para a sua total satisfação.</p>
+          <ul class="service-card__list">
+            <li><i class="fas fa-check-circle"></i> Garantia em mão de obra</li>
+            <li><i class="fas fa-check-circle"></i> Peças com procedência</li>
+            <li><i class="fas fa-check-circle"></i> Técnicos certificados</li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== MARCAS / APARELHOS ===== -->
+  <section class="brands section">
+    <div class="container">
+      <p class="brands__label" data-aos="fade-up">Atendemos todas as principais marcas</p>
+      <div class="brands__track" data-aos="fade-up" data-aos-delay="100">
+        <div class="brands__inner">
+          <span class="brand-item">Brastemp</span>
+          <span class="brand-item">Consul</span>
+          <span class="brand-item">Electrolux</span>
+          <span class="brand-item">LG</span>
+          <span class="brand-item">Samsung</span>
+          <span class="brand-item">Panasonic</span>
+          <span class="brand-item">Whirlpool</span>
+          <span class="brand-item">Bosch</span>
+          <span class="brand-item">Midea</span>
+          <span class="brand-item">Philco</span>
+          <!-- duplicate for infinite loop -->
+          <span class="brand-item">Brastemp</span>
+          <span class="brand-item">Consul</span>
+          <span class="brand-item">Electrolux</span>
+          <span class="brand-item">LG</span>
+          <span class="brand-item">Samsung</span>
+          <span class="brand-item">Panasonic</span>
+          <span class="brand-item">Whirlpool</span>
+          <span class="brand-item">Bosch</span>
+          <span class="brand-item">Midea</span>
+          <span class="brand-item">Philco</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== DIFERENCIAIS ===== -->
+  <section class="diferenciais section" id="diferenciais">
+    <div class="container">
+      <div class="diferenciais__inner">
+        <div class="diferenciais__text" data-aos="fade-right">
+          <span class="section__tag">Por que escolher a gente</span>
+          <h2 class="section__title">Excelência em cada <span class="gradient-text">detalhe</span></h2>
+          <p class="section__desc">Com mais de 15 anos no mercado, a Refrigeração Santos é referência em Barueri pela qualidade, agilidade e honestidade no atendimento.</p>
+
+          <div class="diferencial-item">
+            <div class="diferencial-item__icon"><i class="fas fa-bolt"></i></div>
+            <div>
+              <h4>Atendimento Rápido</h4>
+              <p>Agendamento pelo WhatsApp e diagnóstico no mesmo dia.</p>
+            </div>
+          </div>
+
+          <div class="diferencial-item">
+            <div class="diferencial-item__icon"><i class="fas fa-medal"></i></div>
+            <div>
+              <h4>Técnicos Especializados</h4>
+              <p>Equipe qualificada com anos de experiência em refrigeração e linha branca.</p>
+            </div>
+          </div>
+
+          <div class="diferencial-item">
+            <div class="diferencial-item__icon"><i class="fas fa-heart"></i></div>
+            <div>
+              <h4>Empresa com Propósito</h4>
+              <p>Liderada por mulheres e com ambiente inclusivo LGBTQ+ friendly.</p>
+            </div>
+          </div>
+
+          <div class="diferencial-item">
+            <div class="diferencial-item__icon"><i class="fas fa-tags"></i></div>
+            <div>
+              <h4>Preço Justo</h4>
+              <p>Orçamento transparente e sem surpresas. Peças com procedência e preço competitivo.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="diferenciais__visual" data-aos="fade-left" data-aos-delay="200">
+          <div class="visual-card">
+            <div class="visual-card__inner">
+              <div class="vc-badge vc-badge--1">
+                <i class="fas fa-star"></i>
+                <div>
+                  <strong>4.1 / 5</strong>
+                  <span>No Google</span>
+                </div>
+              </div>
+
+              <div class="vc-ring vc-ring--outer">
+                <div class="vc-ring vc-ring--mid">
+                  <div class="vc-ring vc-ring--inner">
+                    <div class="vc-center">
+                      <i class="fas fa-snowflake vc-center__icon"></i>
+                      <span>15 anos</span>
+                      <span>de expertise</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="vc-badge vc-badge--2">
+                <i class="fas fa-map-marker-alt"></i>
+                <div>
+                  <strong>Barueri, SP</strong>
+                  <span>Loja física</span>
+                </div>
+              </div>
+
+              <div class="vc-badge vc-badge--3">
+                <i class="fab fa-whatsapp"></i>
+                <div>
+                  <strong>WhatsApp</strong>
+                  <span>Atendimento rápido</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PROCESSO / COMO FUNCIONA ===== -->
+  <section class="processo section">
+    <div class="container">
+      <div class="section__header" data-aos="fade-up">
+        <span class="section__tag">Simples e rápido</span>
+        <h2 class="section__title">Como <span class="gradient-text">funciona</span></h2>
+        <p class="section__desc">Em apenas 4 etapas, seu equipamento volta a funcionar perfeitamente.</p>
+      </div>
+
+      <div class="processo__steps">
+        <div class="processo__step" data-aos="fade-up" data-aos-delay="0">
+          <div class="pstep__number">01</div>
+          <div class="pstep__icon"><i class="fab fa-whatsapp"></i></div>
+          <h3>Entre em Contato</h3>
+          <p>Mande uma mensagem no WhatsApp ou ligue para nós descrevendo o problema do equipamento.</p>
+        </div>
+        <div class="processo__connector" data-aos="fade-up" data-aos-delay="50"></div>
+
+        <div class="processo__step" data-aos="fade-up" data-aos-delay="100">
+          <div class="pstep__number">02</div>
+          <div class="pstep__icon"><i class="fas fa-calendar-alt"></i></div>
+          <h3>Agendamento</h3>
+          <p>Agendamos uma visita técnica ou você pode trazer o equipamento até nossa loja em Barueri.</p>
+        </div>
+        <div class="processo__connector" data-aos="fade-up" data-aos-delay="150"></div>
+
+        <div class="processo__step" data-aos="fade-up" data-aos-delay="200">
+          <div class="pstep__number">03</div>
+          <div class="pstep__icon"><i class="fas fa-search"></i></div>
+          <h3>Diagnóstico</h3>
+          <p>Nosso técnico realiza a avaliação completa e apresenta o orçamento sem compromisso.</p>
+        </div>
+        <div class="processo__connector" data-aos="fade-up" data-aos-delay="250"></div>
+
+        <div class="processo__step" data-aos="fade-up" data-aos-delay="300">
+          <div class="pstep__number">04</div>
+          <div class="pstep__icon"><i class="fas fa-check-circle"></i></div>
+          <h3>Reparo e Entrega</h3>
+          <p>Após a aprovação, executamos o serviço com qualidade e entregamos com garantia.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== AVALIAÇÕES ===== -->
+  <section class="avaliacoes section" id="avaliacoes">
+    <div class="container">
+      <div class="section__header" data-aos="fade-up">
+        <span class="section__tag">O que dizem sobre nós</span>
+        <h2 class="section__title">Avaliações dos <span class="gradient-text">Clientes</span></h2>
+        <div class="rating-summary" data-aos="fade-up" data-aos-delay="100">
+          <span class="rating-big">4.1</span>
+          <div class="rating-stars">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star-half-alt"></i>
+            <span>47 avaliações no Google</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="avaliacoes__grid">
+        <div class="review-card" data-aos="fade-up" data-aos-delay="0">
+          <div class="review-card__header">
+            <div class="review-avatar">M</div>
+            <div>
+              <strong>Maria S.</strong>
+              <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+            </div>
+          </div>
+          <p>"Ótimo atendimento! Minha geladeira parou de gelar e em dois dias já estava funcionando perfeitamente. Muito profissional e preço justo."</p>
+          <span class="review-date">Há 2 semanas</span>
+        </div>
+
+        <div class="review-card" data-aos="fade-up" data-aos-delay="100">
+          <div class="review-card__header">
+            <div class="review-avatar review-avatar--b">J</div>
+            <div>
+              <strong>João P.</strong>
+              <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+            </div>
+          </div>
+          <p>"Levei minha máquina de lavar que estava vazando. Consertaram na hora, rápido e eficiente. Recomendo muito a Refrigeração Santos!"</p>
+          <span class="review-date">Há 1 mês</span>
+        </div>
+
+        <div class="review-card" data-aos="fade-up" data-aos-delay="200">
+          <div class="review-card__header">
+            <div class="review-avatar review-avatar--c">A</div>
+            <div>
+              <strong>Ana C.</strong>
+              <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i></div>
+            </div>
+          </div>
+          <p>"Precisei de uma borracha de geladeira e encontrei aqui. Atendimento super atencioso. A moça que me atendeu foi excelente, tirou todas as minhas dúvidas."</p>
+          <span class="review-date">Há 3 semanas</span>
+        </div>
+
+        <div class="review-card" data-aos="fade-up" data-aos-delay="300">
+          <div class="review-card__header">
+            <div class="review-avatar review-avatar--d">R</div>
+            <div>
+              <strong>Roberto L.</strong>
+              <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+            </div>
+          </div>
+          <p>"Técnico veio na minha casa no mesmo dia. Freezer com defeito, ele identificou o problema rapidinho e foi resolvido. Preço honesto, sem enrolação!"</p>
+          <span class="review-date">Há 1 mês</span>
+        </div>
+
+        <div class="review-card" data-aos="fade-up" data-aos-delay="400">
+          <div class="review-card__header">
+            <div class="review-avatar review-avatar--e">C</div>
+            <div>
+              <strong>Carla M.</strong>
+              <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i></div>
+            </div>
+          </div>
+          <p>"Empresa séria e de confiança. Tenho indicado para toda a família e amigos. Sempre muito educados e competentes no atendimento."</p>
+          <span class="review-date">Há 2 meses</span>
+        </div>
+
+        <div class="review-card" data-aos="fade-up" data-aos-delay="500">
+          <div class="review-card__header">
+            <div class="review-avatar review-avatar--f">F</div>
+            <div>
+              <strong>Fernando T.</strong>
+              <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+            </div>
+          </div>
+          <p>"Minha geladeira lado a lado com problema no gelo. Consertaram perfeitamente, vieram na hora marcada e o preço ficou dentro do orçamento. 5 estrelas!"</p>
+          <span class="review-date">Há 3 meses</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CTA BANNER ===== -->
+  <section class="cta-banner">
+    <div class="cta-banner__bg"></div>
+    <div class="container cta-banner__content" data-aos="zoom-in">
+      <div class="cta-banner__text">
+        <h2>Seu equipamento com problema?</h2>
+        <p>Fale agora com nossos especialistas e receba um orçamento gratuito!</p>
+      </div>
+      <div class="cta-banner__actions">
+        <a href="https://wa.me/5511940690013?text=Olá!%20Preciso%20de%20um%20orçamento%20de%20manutenção." target="_blank" class="btn btn--white btn--lg">
+          <i class="fab fa-whatsapp"></i>
+          WhatsApp Agora
+        </a>
+        <a href="tel:+551141612856" class="btn btn--outline-white btn--lg">
+          <i class="fas fa-phone"></i>
+          Ligar Agora
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTATO ===== -->
+  <section class="contato section" id="contato">
+    <div class="container">
+      <div class="section__header" data-aos="fade-up">
+        <span class="section__tag">Fale conosco</span>
+        <h2 class="section__title">Entre em <span class="gradient-text">Contato</span></h2>
+        <p class="section__desc">Estamos prontos para ajudar. Escolha o canal que preferir.</p>
+      </div>
+
+      <div class="contato__grid">
+        <div class="contato__info" data-aos="fade-right">
+          <div class="contact-card">
+            <a href="https://wa.me/5511940690013?text=Olá!%20Preciso%20de%20atendimento." target="_blank" class="contact-item contact-item--whatsapp">
+              <div class="contact-item__icon"><i class="fab fa-whatsapp"></i></div>
+              <div>
+                <strong>WhatsApp</strong>
+                <span>(11) 94069-0013</span>
+                <small>Atendimento rápido e orçamentos</small>
+              </div>
+              <i class="fas fa-arrow-right contact-item__arrow"></i>
+            </a>
+
+            <a href="tel:+551141612856" class="contact-item">
+              <div class="contact-item__icon"><i class="fas fa-phone"></i></div>
+              <div>
+                <strong>Telefone</strong>
+                <span>(11) 4161-2856</span>
+                <small>Seg. a Sex. das 8h às 18h</small>
+              </div>
+              <i class="fas fa-arrow-right contact-item__arrow"></i>
+            </a>
+
+            <div class="contact-item">
+              <div class="contact-item__icon"><i class="fas fa-map-marker-alt"></i></div>
+              <div>
+                <strong>Endereço</strong>
+                <span>R. Cafelândia, 251</span>
+                <small>Vila Engenho Novo, Barueri – SP, 06416-150</small>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-item__icon"><i class="fas fa-clock"></i></div>
+              <div>
+                <strong>Horário</strong>
+                <span>Segunda a Sexta-feira</span>
+                <small>Das 8h00 às 18h00</small>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="contato__map" data-aos="fade-left" data-aos-delay="200">
+          <div class="map-wrapper">
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3659.5!2d-46.8762!3d-23.5102!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94cf02a7ab9c1bb5%3A0x7e3b8d48d2a25f90!2sR.%20Caf%C3%BAndia%2C%20251%20-%20Vila%20Engenho%20Novo%2C%20Barueri%20-%20SP%2C%2006416-150!5e0!3m2!1spt-BR!2sbr!4v1680000000000!5m2!1spt-BR!2sbr"
+              width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+              title="Mapa da Refrigeração Santos">
+            </iframe>
+            <a href="https://www.google.com/maps/dir/?api=1&destination=R.+Cafel%C3%A2ndia,+251,+Barueri,+SP" target="_blank" class="map-cta">
+              <i class="fas fa-directions"></i> Como Chegar
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="footer__top">
+      <div class="container footer__grid">
+        <div class="footer__brand">
+          <div class="nav__logo" style="margin-bottom: 1rem;">
+            <div class="logo-icon"><i class="fas fa-snowflake"></i></div>
+            <div class="logo-text">
+              <span class="logo-main">Refrigeração</span>
+              <span class="logo-sub">Santos</span>
+            </div>
+          </div>
+          <p>Especialistas em refrigeração e linha branca em Barueri. Qualidade, rapidez e honestidade em cada atendimento.</p>
+          <div class="footer__social">
+            <a href="https://wa.me/5511940690013" target="_blank" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+            <a href="tel:+551141612856" aria-label="Telefone"><i class="fas fa-phone"></i></a>
+            <a href="https://g.page/r/refrigeracaosantos" target="_blank" aria-label="Google"><i class="fab fa-google"></i></a>
+          </div>
+        </div>
+
+        <div class="footer__links">
+          <h4>Serviços</h4>
+          <ul>
+            <li><a href="#services">Manutenção e Conserto</a></li>
+            <li><a href="#services">Máquinas de Lavar</a></li>
+            <li><a href="#services">Peças e Acessórios</a></li>
+            <li><a href="#services">Atendimento Domiciliar</a></li>
+            <li><a href="#services">Garantia nos Serviços</a></li>
+          </ul>
+        </div>
+
+        <div class="footer__links">
+          <h4>Navegação</h4>
+          <ul>
+            <li><a href="#home">Início</a></li>
+            <li><a href="#services">Serviços</a></li>
+            <li><a href="#diferenciais">Diferenciais</a></li>
+            <li><a href="#avaliacoes">Avaliações</a></li>
+            <li><a href="#contato">Contato</a></li>
+          </ul>
+        </div>
+
+        <div class="footer__contact">
+          <h4>Contato</h4>
+          <ul>
+            <li><i class="fas fa-phone"></i> (11) 4161-2856</li>
+            <li><i class="fab fa-whatsapp"></i> (11) 94069-0013</li>
+            <li><i class="fas fa-map-marker-alt"></i> R. Cafelândia, 251 – Barueri, SP</li>
+            <li><i class="fas fa-clock"></i> Seg–Sex: 8h às 18h</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <div class="container">
+        <p>&copy; 2025 Refrigeração Santos Peças e Serviços. Todos os direitos reservados.</p>
+        <p>Desenvolvido com <i class="fas fa-heart" style="color: var(--primary-light);"></i> para qualidade e excelência</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===== FLOATING WHATSAPP ===== -->
+  <a href="https://wa.me/5511940690013?text=Olá!%20Preciso%20de%20atendimento." target="_blank" class="whatsapp-float" aria-label="WhatsApp">
+    <i class="fab fa-whatsapp"></i>
+    <span class="whatsapp-tooltip">Fale no WhatsApp</span>
+  </a>
+
+  <!-- ===== BACK TO TOP ===== -->
+  <button class="back-to-top" id="backToTop" aria-label="Voltar ao topo">
+    <i class="fas fa-chevron-up"></i>
+  </button>
+
+  <!-- AOS -->
+  <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
